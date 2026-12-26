@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L’épicerie Georges | Adresse gourmande à Nice</title>
+<meta name="description" content="Découvrez l’univers de L’épicerie Georges, 1 rue Jules Gilly à Nice. Site de démonstration : carte et informations à confirmer auprès de l’établissement.">
+<!-- Démonstration : retirer cette ligne lors de la mise en ligne officielle -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#6b1a2b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="L’épicerie Georges | Adresse gourmande à Nice">
+<meta property="og:description" content="Une parenthèse gourmande dans le Vieux-Nice. Site de démonstration.">
+<meta property="og:image" content="https://sarccasm.github.io/epicerie-georges-demo/images/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%236b1a2b'/%3E%3Ctext x='32' y='47' font-family='Didot,Georgia,serif' font-size='44' fill='%23fcf7ec' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="entete"><div>
+  <a class="logo" href="#accueil" aria-label="L’épicerie Georges, accueil"><i>L’épicerie</i><b>Georges</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Navigation principale">
+    <a href="#accueil">Accueil</a><a href="#carte">La carte</a><a href="#esprit">L’esprit Georges</a><a href="#trouver">Nous trouver</a>
+    <a class="btn plein" href="tel:+33668048250">Nous appeler</a>
+  </nav>
+</div></header>
+
+<main id="contenu">
+  <section class="hero" id="accueil">
+    <div class="hero-texte">
+      <h1>Une parenthèse <em>gourmande</em> dans le Vieux-Nice.</h1>
+      <p class="chapo">Découvrez l’univers de L’épicerie Georges, au 1&nbsp;rue Jules Gilly à Nice.</p>
+      <div class="actions"><a class="btn plein" href="#carte">Découvrir la carte</a><a class="btn" href="#contact">Nous contacter</a></div>
+      <address><a href="https://www.google.com/maps?cid=9674482771691705471" target="_blank" rel="noopener">1 Rue Jules Gilly, 06300 Nice</a><a href="tel:+33668048250">+33&nbsp;6&nbsp;68&nbsp;04&nbsp;82&nbsp;50</a></address>
+    </div>
+    <figure><img src="images/hero-800.webp" srcset="images/hero-800.webp 800w, images/hero-1400.webp 1400w, images/hero-2000.webp 2000w" sizes="(max-width:900px) 100vw, 75vw" width="800" height="533" alt="Plateau de fromages, charcuterie, olives et raisins, accompagné d’une baguette" fetchpriority="high"><figcaption class="legende">Image d’illustration</figcaption></figure>
+  </section>
+
+  <section class="zone" id="esprit"><div class="large esprit">
+    <figure><img src="images/pain-olives-640.webp" srcset="images/pain-olives-640.webp 640w, images/pain-olives-960.webp 960w" sizes="(max-width:900px) 90vw, 720px" width="640" height="427" alt="Pain à la croûte dorée et bols d’olives sur une nappe en lin" loading="lazy" decoding="async"></figure>
+    <div>
+      <h2>L’esprit Georges</h2>
+      <p class="accroche">Du pain que l’on rompt, un bol d’olives qui passe de main en main.</p>
+      <p>Ici, on imagine une table où rien ne presse. On goûte, on compare, on se ressert. Une saveur nouvelle lance la conversation, et la conversation prolonge le repas.</p>
+      <p>Le plaisir tient à peu de chose&nbsp;: quelques assiettes au milieu, de la curiosité et le temps d’être ensemble.</p>
+    </div>
+  </div></section>
+
+  <section class="zone" id="carte" style="padding-top:0">
+    <div class="carte">
+      <div class="carte-tete">
+        <h2>À découvrir</h2>
+        <p class="avis">Carte illustrative créée pour cette démonstration. Plats, prix et disponibilités à confirmer auprès de l’établissement.</p>
+        <div class="filtres" role="group" aria-label="Filtrer la carte par catégorie"><button type="button" data-cat="tout" aria-pressed="true">Toute la carte</button><button type="button" data-cat="partager" aria-pressed="false">À partager</button><button type="button" data-cat="assiettes" aria-pressed="false">Assiettes gourmandes</button><button type="button" data-cat="douceurs" aria-pressed="false">Douceurs</button><button type="button" data-cat="boissons" aria-pressed="false">Boissons sans alcool</button></div>
+        <p id="etat" class="saut" role="status"></p>
+      </div>
+      <section class="cat" id="partager" aria-labelledby="t-partager">
+        <div class="photos"><img src="images/fromages-560.webp" srcset="images/fromages-560.webp 560w, images/fromages-1000.webp 1000w" sizes="(max-width:900px) 85vw, 520px" width="560" height="448" alt="Fromage persillé, figue et noix" loading="lazy" decoding="async"><img src="images/assortiment-500.webp" srcset="images/assortiment-500.webp 500w" sizes="(max-width:900px) 50vw, 310px" width="500" height="400" alt="Chorizo, olives et tranches de pain" loading="lazy" decoding="async"></div>
+        <div><h3 id="t-partager">À partager</h3><ul>
+          <li class="plat"><div><span>Planche de fromages</span><span>18&nbsp;€</span></div><p>Sélection de fromages, figues et noix.</p></li>
+          <li class="plat"><div><span>Assortiment apéritif</span><span>19&nbsp;€</span></div><p>Charcuterie, olives et pain, à picorer à plusieurs.</p></li>
+          <li class="plat"><div><span>Pain &amp; olives</span><span>7&nbsp;€</span></div><p>Olives vertes et noires, pain à la croûte dorée.</p></li>
+        </ul></div>
+      </section>
+      <section class="cat" id="assiettes" aria-labelledby="t-assiettes">
+        <div class="photos"><img src="images/legumes-560.webp" srcset="images/legumes-560.webp 560w, images/legumes-1000.webp 1000w" sizes="(max-width:900px) 85vw, 520px" width="560" height="448" alt="Assiette de légumes, avocat et pois chiches" loading="lazy" decoding="async"><img src="images/salade-560.webp" srcset="images/salade-560.webp 560w, images/salade-1000.webp 1000w" sizes="(max-width:900px) 50vw, 310px" width="560" height="448" alt="Salade de jeunes pousses, pastèque et fromage émietté" loading="lazy" decoding="async"></div>
+        <div><h3 id="t-assiettes">Assiettes gourmandes</h3><ul>
+          <li class="plat"><div><span>Assiette de légumes</span><span>16&nbsp;€</span></div><p>Avocat, tomates cerises, pois chiches et patate douce.</p></li>
+          <li class="plat"><div><span>Salade sucrée-salée</span><span>15&nbsp;€</span></div><p>Jeunes pousses, pastèque, myrtilles et fromage émietté.</p></li>
+          <li class="plat"><div><span>Tartine à la tomate</span><span>12&nbsp;€</span></div><p>Pain grillé, tomates, olives noires et herbes.</p></li>
+        </ul></div>
+      </section>
+      <section class="cat" id="douceurs" aria-labelledby="t-douceurs">
+        <div class="photos"><img src="images/tarte-citron-560.webp" srcset="images/tarte-citron-560.webp 560w, images/tarte-citron-1000.webp 1000w" sizes="(max-width:900px) 85vw, 520px" width="560" height="448" alt="Tarte meringuée aux agrumes" loading="lazy" decoding="async"><img src="images/verrine-560.webp" srcset="images/verrine-560.webp 560w, images/verrine-1000.webp 1000w" sizes="(max-width:900px) 50vw, 310px" width="560" height="448" alt="Verrines crémeuses aux fraises" loading="lazy" decoding="async"></div>
+        <div><h3 id="t-douceurs">Douceurs</h3><ul>
+          <li class="plat"><div><span>Tarte meringuée aux agrumes</span><span>8&nbsp;€</span></div><p>Pâte sablée, crème aux agrumes et meringue dorée.</p></li>
+          <li class="plat"><div><span>Verrine aux fraises</span><span>7&nbsp;€</span></div><p>Crème onctueuse et morceaux de fraises.</p></li>
+        </ul></div>
+      </section>
+      <section class="cat" id="boissons" aria-labelledby="t-boissons">
+        <div class="photos"><img src="images/citronnade-560.webp" srcset="images/citronnade-560.webp 560w, images/citronnade-1000.webp 1000w" sizes="(max-width:900px) 85vw, 520px" width="560" height="448" alt="Citronnade à la menthe" loading="lazy" decoding="async"><img src="images/cafe-560.webp" srcset="images/cafe-560.webp 560w, images/cafe-1000.webp 1000w" sizes="(max-width:900px) 50vw, 310px" width="560" height="448" alt="Tasses de café au lait" loading="lazy" decoding="async"></div>
+        <div><h3 id="t-boissons">Boissons sans alcool</h3><ul>
+          <li class="plat"><div><span>Citronnade à la menthe</span><span>5&nbsp;€</span></div><p>Citron, citron vert et feuilles de menthe.</p></li>
+          <li class="plat"><div><span>Café</span><span>3&nbsp;€</span></div><p>Court, allongé ou avec une mousse de lait.</p></li>
+        </ul></div>
+      </section>
+    </div>
+  </section>
+
+  <section class="boutique sombre" id="epicerie">
+    <div class="store" aria-hidden="true"></div>
+    <div class="large">
+      <div class="boutique-tete"><h2>L’univers épicerie</h2><p>Quelques idées à poser sur l’étagère de la cuisine, pour prolonger le plaisir à la maison.</p></div>
+      <ul class="etagere">
+      <li><div class="img"><img src="images/huile-480.webp" srcset="images/huile-480.webp 480w, images/huile-900.webp 900w" sizes="(max-width:640px) 85vw, 380px" width="480" height="600" alt="Bouteille d’huile d’olive et olives" loading="lazy" decoding="async"></div><div class="etiquette"><h3>Huiles &amp; condiments</h3><p>De quoi relever une salade, une tranche de pain ou un plat tout simple.</p></div></li>
+      <li><div class="img"><img src="images/confiture-480.webp" srcset="images/confiture-480.webp 480w, images/confiture-900.webp 900w" sizes="(max-width:640px) 85vw, 380px" width="480" height="600" alt="Pots de confiture de fraises" loading="lazy" decoding="async"></div><div class="etiquette"><h3>Confitures &amp; douceurs</h3><p>Des pots colorés pour les tartines du matin et les envies de sucré.</p></div></li>
+      <li><div class="img"><img src="images/biscuits-480.webp" srcset="images/biscuits-480.webp 480w, images/biscuits-900.webp 900w" sizes="(max-width:640px) 85vw, 380px" width="480" height="600" alt="Biscuits aux pépites de chocolat" loading="lazy" decoding="async"></div><div class="etiquette"><h3>Biscuits &amp; gourmandises</h3><p>À glisser dans un panier, à offrir ou à croquer avec un café.</p></div></li>
+      </ul>
+      <div class="boutique-pied"><a class="btn clair" href="#contact">Se renseigner</a><p>Sélection illustrative. Assortiment à confirmer sur place.</p></div>
+    </div>
+  </section>
+
+  <section class="zone" id="galerie"><div class="large">
+    <div class="galerie-tete"><h2>Un aperçu de l’ambiance</h2><p class="note">Images d’ambiance à titre d’illustration</p></div>
+    <div class="galerie">
+      <button type="button" class=haut data-grand="images/g-ruelle-960.webp"><img src="images/g-ruelle-640.webp" srcset="images/g-ruelle-640.webp 640w, images/g-ruelle-960.webp 960w" sizes="(max-width:640px) 48vw, 25vw" width="640" height="853" alt="Ruelle ensoleillée du Vieux-Nice" loading="lazy" decoding="async"></button>
+      <button type="button" data-grand="images/g-fenetres-1280.webp"><img src="images/g-fenetres-640.webp" srcset="images/g-fenetres-640.webp 640w, images/g-fenetres-1280.webp 1280w" sizes="(max-width:640px) 95vw, 50vw" width="640" height="426" alt="Fenêtres fleuries à Nice" loading="lazy" decoding="async"></button>
+      <button type="button" class=haut data-grand="images/g-fromage-1400.webp"><img src="images/g-fromage-640.webp" srcset="images/g-fromage-640.webp 640w, images/g-fromage-1400.webp 1400w" sizes="(max-width:640px) 48vw, 25vw" width="640" height="800" alt="Fromage et grains de grenade sur ardoise" loading="lazy" decoding="async"></button>
+      <button type="button" data-grand="images/g-olives-1280.webp"><img src="images/g-olives-640.webp" srcset="images/g-olives-640.webp 640w, images/g-olives-1280.webp 1280w" sizes="(max-width:640px) 95vw, 50vw" width="640" height="480" alt="Olives sur un étal du marché, à Nice" loading="lazy" decoding="async"></button>
+      <button type="button" data-grand="images/g-pistaches-960.webp"><img src="images/g-pistaches-640.webp" srcset="images/g-pistaches-640.webp 640w, images/g-pistaches-960.webp 960w" sizes="(max-width:640px) 95vw, 50vw" width="640" height="427" alt="Fromage affiné et pistaches" loading="lazy" decoding="async"></button>
+      <button type="button" data-grand="images/g-tartines-1400.webp"><img src="images/g-tartines-640.webp" srcset="images/g-tartines-640.webp 640w, images/g-tartines-1400.webp 1400w" sizes="(max-width:640px) 95vw, 50vw" width="640" height="960" alt="Tartines aux tomates et au fromage" loading="lazy" decoding="async"></button>
+      </div>
+  </div></section>
+
+  <section class="zone question sombre" id="contact">
+    <h2>Une question avant de venir&nbsp;?</h2>
+    <p>Appelez-nous pour vous renseigner sur la carte, les horaires ou les possibilités de réservation.</p>
+    <a class="numero" href="tel:+33668048250">+33 6 68 04 82 50</a>
+    <a class="btn clair" href="tel:+33668048250">Appeler L’épicerie Georges</a>
+  </section>
+
+  <section class="zone" id="trouver"><div class="large trouver">
+    <div>
+      <h2>Retrouvez-nous</h2>
+      <dl class="coord">
+        <div><dt>Nom</dt><dd>L’épicerie Georges</dd></div>
+        <div><dt>Adresse</dt><dd>1 Rue Jules Gilly, 06300 Nice, France</dd></div>
+        <div><dt>Téléphone</dt><dd><a href="tel:+33668048250">+33 6 68 04 82 50</a></dd></div>
+        <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/LEpicerie-Georges-876470152502037/" target="_blank" rel="noopener">L’Épicerie Georges</a></dd></div>
+      </dl>
+      <p>Contactez-nous pour connaître les horaires et préparer votre visite.</p>
+      <div class="actions"><a class="btn plein" href="https://www.google.com/maps?cid=9674482771691705471" target="_blank" rel="noopener">Obtenir l’itinéraire</a><a class="btn" href="tel:+33668048250">Nous appeler</a><a class="btn" href="https://www.facebook.com/LEpicerie-Georges-876470152502037/" target="_blank" rel="noopener">Voir Facebook</a></div>
+    </div>
+    <div>
+      <a class="adresse" href="https://www.google.com/maps?cid=9674482771691705471" target="_blank" rel="noopener"><img src="images/facade-640.webp" srcset="images/facade-640.webp 640w, images/facade-1280.webp 1280w" sizes="(max-width:900px) 90vw, 600px" width="640" height="356" alt="Façade rose aux volets clairs, à Nice" loading="lazy" decoding="async"><span class="rue">1 Rue Jules Gilly</span><span class="ville">06300 Nice, France</span><span class="lien">Ouvrir dans Google Maps</span></a>
+      <p class="note" style="margin-top:12px">Façade niçoise à titre d’illustration, et non celle de l’établissement.</p>
+    </div>
+  </div></section>
+</main>
+
+<footer class="pied sombre"><div class="large">
+  <div class="pied-grille">
+    <a class="logo" href="#accueil" aria-label="L’épicerie Georges, accueil"><i>L’épicerie</i><b>Georges</b></a>
+    <nav aria-label="Navigation de pied de page"><ul><li><a href="#accueil">Accueil</a></li><li><a href="#carte">La carte</a></li><li><a href="#esprit">L’esprit Georges</a></li><li><a href="#trouver">Nous trouver</a></li></ul></nav>
+    <address>1 Rue Jules Gilly<br>06300 Nice, France<br><a href="tel:+33668048250">+33 6 68 04 82 50</a><br><a href="https://www.facebook.com/LEpicerie-Georges-876470152502037/" target="_blank" rel="noopener">Facebook</a></address>
+  </div>
+  <div class="bas"><p>Site de démonstration · Carte et informations à confirmer</p>
+  <details><summary>Crédits photos</summary>
+    <p>Gastronomie&nbsp;: Unsplash et StockSnap (CC0).</p>
+    <p>Nice, via Wikimedia Commons, images redimensionnées et recadrées&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Nice-ruelle-vieux-quartiers.jpg" target="_blank" rel="noopener">ruelle</a>, Rundvald, domaine public&nbsp;; <a href="https://commons.wikimedia.org/wiki/File:Rue_de_Nice_avril_fen%C3%AAtres_fleuries_2018a27.jpg" target="_blank" rel="noopener">fenêtres fleuries</a> et <a href="https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_rose_Nice_avril_2018a37.jpg" target="_blank" rel="noopener">façade rose</a>, Lamiot, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>&nbsp;; <a href="https://commons.wikimedia.org/wiki/File:March%C3%A9_de_Provence_012.jpg" target="_blank" rel="noopener">étal d’olives</a>, Arnaud 25, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+  </details></div>
+</div></footer>
+
+<nav class="barre" aria-label="Accès rapides"><a href="#carte">La carte</a><a href="tel:+33668048250">Appeler</a><a href="https://www.google.com/maps?cid=9674482771691705471" target="_blank" rel="noopener">Itinéraire</a></nav>
+
+<dialog class="sombre" aria-label="Photo agrandie"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""><p></p><div class="actions"><button class="btn prec" type="button">Précédente</button><button class="btn suiv" type="button">Suivante</button><button class="btn fermer" type="button">Fermer</button></div></dialog>
+</body>
+</html>
